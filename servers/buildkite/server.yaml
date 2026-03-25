@@ -11,7 +11,7 @@ about:
   icon: https://avatars.githubusercontent.com/u/5055988?v=4
 source:
   project: https://github.com/buildkite/buildkite-mcp-server
-  commit: cf2d01c854387183c45854cda09d96ab5fc5a580
+  commit: 70df71ea8188d1050cb1332c4f4e65571c8b35c3
   dockerfile: Dockerfile.local
 config:
   description: Configure the connection to Buildkite
