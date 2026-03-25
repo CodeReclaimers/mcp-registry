@@ -12,7 +12,7 @@ about:
 source:
   project: https://github.com/grafana/mcp-grafana
   branch: main
-  commit: b409be1f529e3758fac5e00e8e7f0270ec2ee342
+  commit: b0dcc5b468192a585c0cddffb91182e014f81a81
 run:
   command:
     - --transport=stdio
