@@ -12,7 +12,7 @@ about:
 source:
   project: https://github.com/SonarSource/sonarqube-mcp-server
   branch: master
-  commit: 801a8a785b2aba2d7ba3fa055af4d7bc788e1d55
+  commit: bd8c25d588e295554c49088d470751b2755f6541
 config:
   description: Configure the connection to SonarQube
   secrets:
